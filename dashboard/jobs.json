@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T14:50:46.467135+00:00",
-  "count": 0,
+  "generated_at": "2026-12-30T13:58:15.875506+00:00",
+  "count": 1,
   "meta": {
     "locations": [
       "Dubai",
@@ -23,5 +23,25 @@
     "needs_api_keys": false,
     "message": "Career boards + Groq ranking."
   },
-  "jobs": []
+  "jobs": [
+    {
+      "source": "greenhouse:deliveroo",
+      "id": "greenhouse:deliveroo:8511261",
+      "title": "Designer - Fixed Term Contract",
+      "company": "Deliveroo",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8511261",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;Our Global Structure&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;br&gt;Deliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we\u2019re unlocking new possibilities as one global team.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;As Designer, you&#39;ll be responsible for delivering creative assets across Deliveroo&#39;s campaigns and media plans in the UAE and KW. Your work will range across CRM and in-app creative (including animated spotlights, app banners and emails), social content such as posts and stories, and motion graphics and animated content for digital and social channels. You&#39;ll also adapt campaigns creatively across formats and placements, and write the campaign copy yourself, including Arabic translation.&lt;br&gt;&lt;br&gt;You&#39;ll be part of a global creative team, collaborating with designers, marketers and brand teams across Deliveroo&#39;s markets. This means you&#39;ll help shape global campaigns for the local audience while sharing ideas and best practice with colleagues around the world, giving you exposure to a wide range of perspectives and work.&lt;/p&gt; &lt;p&gt;You&#39;ll report to our Global Design Lead in London and be based in our UAE office. We work hybrid, with at least 3 days a week in the office.&amp;nbsp;&lt;em&gt;Please note, this is a fixed term contract role.&amp;nbsp;&lt;/em&gt;&lt;/p&gt; &lt;h2&gt;&lt;strong&gt;Key Responsibilities&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;&lt;strong&gt;Creative Design &amp;amp; Campaign Development&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Develop engaging creative across social media, email, in-app placements, flyers, out-of-home advertising, event materials, and merchandise.&lt;/li&gt; &lt;li&gt;Translate design briefs into innovative concepts and effective visual solutions.&lt;/li&gt; &lt;li&gt;Create static artwork and assets for motion graphics to support restaurant campaigns, social media, and digital initiatives.&lt;/li&gt; &lt;li&gt;Lead the creative development and execution of high-priority campaigns, from initial concept through final delivery.&lt;/li&gt; &lt;li&gt;Develop branding and visual assets for events and campaigns in line with brand guidelines.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;Brand Consistency &amp;amp; Localisation&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Maintain a consistent visual identity and high creative standards across all channels and materials.&lt;/li&gt; &lt;li&gt;Adapt global campaign toolkits to meet the needs of the Kuwait and UAE markets, ensuring cultural relevance and brand alignment.&lt;/li&gt; &lt;li&gt;Take ownership of English and Arabic copywriting for Kuwait and UAE, ensuring accuracy, local relevance, and consistency with the brand\u2019s tone of voice.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;Collaboration &amp;amp; Stakeholder Management&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Work closely with copywriters, designers, motion designers, and artworkers to bring creative concepts to life.&lt;/li&gt; &lt;li&gt;Partner with project managers and teams across Brand, Product, CRM, Social, and other departments to deliver against campaign objectives.&lt;/li&gt; &lt;li&gt;Coordinate stakeholder feedback and approvals to keep projects aligned and moving forward.&lt;/li&gt; &lt;li&gt;Contribute to brainstorming sessions and provide constructive feedback to strengthen creative outcomes.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;Team Leadership &amp;amp; Delivery&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Lead and manage the design team in UAE, providing clear creative direction and feedback.&lt;/li&gt; &lt;li&gt;Manage team workloads, allocate tasks, and prioritise projects to meet deadlines.&lt;/li&gt; &lt;li&gt;O",
+      "posted_at": "2026-12-23T12:54:34-05:00",
+      "age_hours": 164.1,
+      "resume_id": "6+",
+      "resume_label": "6+ years React Native",
+      "resume_path": "resumes/Athul_S_Babu-_Software_Developer_6_.pdf",
+      "match_score": 25.0,
+      "matched_role": "",
+      "matched_skills": "",
+      "why_match": "Queued for Groq relevance check",
+      "apply_status": "pending"
+    }
+  ]
 }
